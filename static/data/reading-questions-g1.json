@@ -1,0 +1,583 @@
+[
+  {
+    "kanji": "一",
+    "questions": [
+      { "reading": "いち", "type": "on", "sentence": "（　）ばん大きい", "answer": "いち" },
+      { "reading": "ひと", "type": "kun", "sentence": "（　）つください", "answer": "ひと" },
+      { "reading": "いっ", "type": "on", "sentence": "（　）ぽん", "answer": "いっ" }
+    ]
+  },
+  {
+    "kanji": "二",
+    "questions": [
+      { "reading": "に", "type": "on", "sentence": "（　）かい目", "answer": "に" },
+      { "reading": "ふた", "type": "kun", "sentence": "（　）つある", "answer": "ふた" }
+    ]
+  },
+  {
+    "kanji": "三",
+    "questions": [
+      { "reading": "さん", "type": "on", "sentence": "（　）がつ", "answer": "さん" },
+      { "reading": "み", "type": "kun", "sentence": "（　）つ子", "answer": "み" },
+      { "reading": "みっ", "type": "kun", "sentence": "（　）つ", "answer": "みっ" }
+    ]
+  },
+  {
+    "kanji": "四",
+    "questions": [
+      { "reading": "し", "type": "on", "sentence": "（　）がつ", "answer": "し" },
+      { "reading": "よん", "type": "kun", "sentence": "（　）人いる", "answer": "よん" },
+      { "reading": "よっ", "type": "kun", "sentence": "（　）つ", "answer": "よっ" }
+    ]
+  },
+  {
+    "kanji": "五",
+    "questions": [
+      { "reading": "ご", "type": "on", "sentence": "（　）がつ", "answer": "ご" },
+      { "reading": "いつ", "type": "kun", "sentence": "（　）つ", "answer": "いつ" }
+    ]
+  },
+  {
+    "kanji": "六",
+    "questions": [
+      { "reading": "ろく", "type": "on", "sentence": "（　）がつ", "answer": "ろく" },
+      { "reading": "む", "type": "kun", "sentence": "（　）っつ", "answer": "む" },
+      { "reading": "むい", "type": "kun", "sentence": "（　）か", "answer": "むい" }
+    ]
+  },
+  {
+    "kanji": "七",
+    "questions": [
+      { "reading": "しち", "type": "on", "sentence": "（　）がつ", "answer": "しち" },
+      { "reading": "なな", "type": "kun", "sentence": "（　）つ", "answer": "なな" },
+      { "reading": "なの", "type": "kun", "sentence": "（　）か", "answer": "なの" }
+    ]
+  },
+  {
+    "kanji": "八",
+    "questions": [
+      { "reading": "はち", "type": "on", "sentence": "（　）がつ", "answer": "はち" },
+      { "reading": "や", "type": "kun", "sentence": "（　）っつ", "answer": "や" },
+      { "reading": "よう", "type": "kun", "sentence": "（　）か", "answer": "よう" }
+    ]
+  },
+  {
+    "kanji": "九",
+    "questions": [
+      { "reading": "きゅう", "type": "on", "sentence": "（　）がつ", "answer": "きゅう" },
+      { "reading": "く", "type": "on", "sentence": "（　）じ", "answer": "く" },
+      { "reading": "ここの", "type": "kun", "sentence": "（　）つ", "answer": "ここの" }
+    ]
+  },
+  {
+    "kanji": "十",
+    "questions": [
+      { "reading": "じゅう", "type": "on", "sentence": "（　）がつ", "answer": "じゅう" },
+      { "reading": "とお", "type": "kun", "sentence": "（　）", "answer": "とお" }
+    ]
+  },
+  {
+    "kanji": "百",
+    "questions": [
+      { "reading": "ひゃく", "type": "on", "sentence": "（　）えん", "answer": "ひゃく" },
+      { "reading": "びゃく", "type": "on", "sentence": "三（　）", "answer": "びゃく" }
+    ]
+  },
+  {
+    "kanji": "千",
+    "questions": [
+      { "reading": "せん", "type": "on", "sentence": "（　）えん", "answer": "せん" },
+      { "reading": "ち", "type": "kun", "sentence": "（　）ば", "answer": "ち" }
+    ]
+  },
+  {
+    "kanji": "上",
+    "questions": [
+      { "reading": "うえ", "type": "kun", "sentence": "つくえの（　）", "answer": "うえ" },
+      { "reading": "あ", "type": "kun", "sentence": "（　）がる", "answer": "あ" },
+      { "reading": "のぼ", "type": "kun", "sentence": "山に（　）る", "answer": "のぼ" },
+      { "reading": "じょう", "type": "on", "sentence": "（　）ず", "answer": "じょう" }
+    ]
+  },
+  {
+    "kanji": "下",
+    "questions": [
+      { "reading": "した", "type": "kun", "sentence": "つくえの（　）", "answer": "した" },
+      { "reading": "さ", "type": "kun", "sentence": "（　）がる", "answer": "さ" },
+      { "reading": "くだ", "type": "kun", "sentence": "山を（　）る", "answer": "くだ" },
+      { "reading": "お", "type": "kun", "sentence": "（　）りる", "answer": "お" },
+      { "reading": "か", "type": "on", "sentence": "地（　）", "answer": "か" }
+    ]
+  },
+  {
+    "kanji": "左",
+    "questions": [
+      { "reading": "ひだり", "type": "kun", "sentence": "（　）手", "answer": "ひだり" },
+      { "reading": "さ", "type": "on", "sentence": "（　）右", "answer": "さ" }
+    ]
+  },
+  {
+    "kanji": "右",
+    "questions": [
+      { "reading": "みぎ", "type": "kun", "sentence": "（　）手", "answer": "みぎ" },
+      { "reading": "う", "type": "on", "sentence": "左（　）", "answer": "う" }
+    ]
+  },
+  {
+    "kanji": "中",
+    "questions": [
+      { "reading": "なか", "type": "kun", "sentence": "はこの（　）", "answer": "なか" },
+      { "reading": "ちゅう", "type": "on", "sentence": "（　）がっこう", "answer": "ちゅう" }
+    ]
+  },
+  {
+    "kanji": "大",
+    "questions": [
+      { "reading": "おお", "type": "kun", "sentence": "（　）きい", "answer": "おお" },
+      { "reading": "だい", "type": "on", "sentence": "（　）がく", "answer": "だい" },
+      { "reading": "たい", "type": "on", "sentence": "（　）せつ", "answer": "たい" }
+    ]
+  },
+  {
+    "kanji": "小",
+    "questions": [
+      { "reading": "ちい", "type": "kun", "sentence": "（　）さい", "answer": "ちい" },
+      { "reading": "こ", "type": "kun", "sentence": "（　）がた", "answer": "こ" },
+      { "reading": "しょう", "type": "on", "sentence": "（　）がっこう", "answer": "しょう" }
+    ]
+  },
+  {
+    "kanji": "月",
+    "questions": [
+      { "reading": "つき", "type": "kun", "sentence": "（　）がきれい", "answer": "つき" },
+      { "reading": "がつ", "type": "on", "sentence": "一（　）", "answer": "がつ" },
+      { "reading": "げつ", "type": "on", "sentence": "（　）ようび", "answer": "げつ" }
+    ]
+  },
+  {
+    "kanji": "日",
+    "questions": [
+      { "reading": "ひ", "type": "kun", "sentence": "（　）がのぼる", "answer": "ひ" },
+      { "reading": "にち", "type": "on", "sentence": "（　）ようび", "answer": "にち" },
+      { "reading": "か", "type": "kun", "sentence": "三（　）", "answer": "か" }
+    ]
+  },
+  {
+    "kanji": "年",
+    "questions": [
+      { "reading": "とし", "type": "kun", "sentence": "（　）をとる", "answer": "とし" },
+      { "reading": "ねん", "type": "on", "sentence": "一（　）生", "answer": "ねん" }
+    ]
+  },
+  {
+    "kanji": "早",
+    "questions": [
+      { "reading": "はや", "type": "kun", "sentence": "（　）い", "answer": "はや" },
+      { "reading": "そう", "type": "on", "sentence": "（　）ちょう", "answer": "そう" }
+    ]
+  },
+  {
+    "kanji": "木",
+    "questions": [
+      { "reading": "き", "type": "kun", "sentence": "大きな（　）", "answer": "き" },
+      { "reading": "もく", "type": "on", "sentence": "（　）ようび", "answer": "もく" }
+    ]
+  },
+  {
+    "kanji": "林",
+    "questions": [
+      { "reading": "はやし", "type": "kun", "sentence": "（　）の中", "answer": "はやし" },
+      { "reading": "りん", "type": "on", "sentence": "森（　）", "answer": "りん" }
+    ]
+  },
+  {
+    "kanji": "山",
+    "questions": [
+      { "reading": "やま", "type": "kun", "sentence": "高い（　）", "answer": "やま" },
+      { "reading": "さん", "type": "on", "sentence": "ふじ（　）", "answer": "さん" }
+    ]
+  },
+  {
+    "kanji": "川",
+    "questions": [
+      { "reading": "かわ", "type": "kun", "sentence": "（　）で泳ぐ", "answer": "かわ" },
+      { "reading": "せん", "type": "on", "sentence": "河（　）", "answer": "せん" }
+    ]
+  },
+  {
+    "kanji": "土",
+    "questions": [
+      { "reading": "つち", "type": "kun", "sentence": "（　）をほる", "answer": "つち" },
+      { "reading": "ど", "type": "on", "sentence": "（　）ようび", "answer": "ど" }
+    ]
+  },
+  {
+    "kanji": "空",
+    "questions": [
+      { "reading": "そら", "type": "kun", "sentence": "青い（　）", "answer": "そら" },
+      { "reading": "くう", "type": "on", "sentence": "（　）き", "answer": "くう" },
+      { "reading": "あ", "type": "kun", "sentence": "（　）く", "answer": "あ" }
+    ]
+  },
+  {
+    "kanji": "田",
+    "questions": [
+      { "reading": "た", "type": "kun", "sentence": "（　）んぼ", "answer": "た" },
+      { "reading": "でん", "type": "on", "sentence": "水（　）", "answer": "でん" }
+    ]
+  },
+  {
+    "kanji": "天",
+    "questions": [
+      { "reading": "あま", "type": "kun", "sentence": "（　）の川", "answer": "あま" },
+      { "reading": "てん", "type": "on", "sentence": "（　）気", "answer": "てん" }
+    ]
+  },
+  {
+    "kanji": "生",
+    "questions": [
+      { "reading": "い", "type": "kun", "sentence": "（　）きる", "answer": "い" },
+      { "reading": "う", "type": "kun", "sentence": "（　）まれる", "answer": "う" },
+      { "reading": "せい", "type": "on", "sentence": "（　）と", "answer": "せい" },
+      { "reading": "なま", "type": "kun", "sentence": "（　）たまご", "answer": "なま" }
+    ]
+  },
+  {
+    "kanji": "花",
+    "questions": [
+      { "reading": "はな", "type": "kun", "sentence": "きれいな（　）", "answer": "はな" },
+      { "reading": "か", "type": "on", "sentence": "（　）びん", "answer": "か" }
+    ]
+  },
+  {
+    "kanji": "草",
+    "questions": [
+      { "reading": "くさ", "type": "kun", "sentence": "（　）むら", "answer": "くさ" },
+      { "reading": "そう", "type": "on", "sentence": "（　）げん", "answer": "そう" }
+    ]
+  },
+  {
+    "kanji": "虫",
+    "questions": [
+      { "reading": "むし", "type": "kun", "sentence": "（　）をつかまえる", "answer": "むし" },
+      { "reading": "ちゅう", "type": "on", "sentence": "こん（　）", "answer": "ちゅう" }
+    ]
+  },
+  {
+    "kanji": "犬",
+    "questions": [
+      { "reading": "いぬ", "type": "kun", "sentence": "（　）をかう", "answer": "いぬ" },
+      { "reading": "けん", "type": "on", "sentence": "番（　）", "answer": "けん" }
+    ]
+  },
+  {
+    "kanji": "人",
+    "questions": [
+      { "reading": "ひと", "type": "kun", "sentence": "あの（　）", "answer": "ひと" },
+      { "reading": "にん", "type": "on", "sentence": "三（　）", "answer": "にん" },
+      { "reading": "じん", "type": "on", "sentence": "日本（　）", "answer": "じん" }
+    ]
+  },
+  {
+    "kanji": "名",
+    "questions": [
+      { "reading": "な", "type": "kun", "sentence": "（　）まえ", "answer": "な" },
+      { "reading": "めい", "type": "on", "sentence": "有（　）", "answer": "めい" }
+    ]
+  },
+  {
+    "kanji": "女",
+    "questions": [
+      { "reading": "おんな", "type": "kun", "sentence": "（　）の子", "answer": "おんな" },
+      { "reading": "じょ", "type": "on", "sentence": "（　）し", "answer": "じょ" }
+    ]
+  },
+  {
+    "kanji": "男",
+    "questions": [
+      { "reading": "おとこ", "type": "kun", "sentence": "（　）の子", "answer": "おとこ" },
+      { "reading": "だん", "type": "on", "sentence": "（　）し", "answer": "だん" }
+    ]
+  },
+  {
+    "kanji": "子",
+    "questions": [
+      { "reading": "こ", "type": "kun", "sentence": "女の（　）", "answer": "こ" },
+      { "reading": "し", "type": "on", "sentence": "よう（　）", "answer": "し" }
+    ]
+  },
+  {
+    "kanji": "目",
+    "questions": [
+      { "reading": "め", "type": "kun", "sentence": "（　）がいい", "answer": "め" },
+      { "reading": "もく", "type": "on", "sentence": "（　）てき", "answer": "もく" }
+    ]
+  },
+  {
+    "kanji": "耳",
+    "questions": [
+      { "reading": "みみ", "type": "kun", "sentence": "（　）がいい", "answer": "みみ" },
+      { "reading": "じ", "type": "on", "sentence": "（　）びか", "answer": "じ" }
+    ]
+  },
+  {
+    "kanji": "口",
+    "questions": [
+      { "reading": "くち", "type": "kun", "sentence": "（　）をあける", "answer": "くち" },
+      { "reading": "こう", "type": "on", "sentence": "人（　）", "answer": "こう" }
+    ]
+  },
+  {
+    "kanji": "手",
+    "questions": [
+      { "reading": "て", "type": "kun", "sentence": "（　）をあらう", "answer": "て" },
+      { "reading": "しゅ", "type": "on", "sentence": "せん（　）", "answer": "しゅ" }
+    ]
+  },
+  {
+    "kanji": "足",
+    "questions": [
+      { "reading": "あし", "type": "kun", "sentence": "（　）がはやい", "answer": "あし" },
+      { "reading": "そく", "type": "on", "sentence": "いっ（　）", "answer": "そく" },
+      { "reading": "た", "type": "kun", "sentence": "（　）りる", "answer": "た" }
+    ]
+  },
+  {
+    "kanji": "見",
+    "questions": [
+      { "reading": "み", "type": "kun", "sentence": "テレビを（　）る", "answer": "み" },
+      { "reading": "けん", "type": "on", "sentence": "はっ（　）", "answer": "けん" }
+    ]
+  },
+  {
+    "kanji": "音",
+    "questions": [
+      { "reading": "おと", "type": "kun", "sentence": "大きな（　）", "answer": "おと" },
+      { "reading": "おん", "type": "on", "sentence": "（　）がく", "answer": "おん" }
+    ]
+  },
+  {
+    "kanji": "力",
+    "questions": [
+      { "reading": "ちから", "type": "kun", "sentence": "（　）もち", "answer": "ちから" },
+      { "reading": "りょく", "type": "on", "sentence": "体（　）", "answer": "りょく" }
+    ]
+  },
+  {
+    "kanji": "気",
+    "questions": [
+      { "reading": "き", "type": "on", "sentence": "天（　）", "answer": "き" },
+      { "reading": "け", "type": "on", "sentence": "湯（　）", "answer": "け" }
+    ]
+  },
+  {
+    "kanji": "円",
+    "questions": [
+      { "reading": "えん", "type": "on", "sentence": "百（　）", "answer": "えん" },
+      { "reading": "まる", "type": "kun", "sentence": "（　）い", "answer": "まる" }
+    ]
+  },
+  {
+    "kanji": "入",
+    "questions": [
+      { "reading": "はい", "type": "kun", "sentence": "中に（　）る", "answer": "はい" },
+      { "reading": "い", "type": "kun", "sentence": "（　）れる", "answer": "い" },
+      { "reading": "にゅう", "type": "on", "sentence": "（　）学", "answer": "にゅう" }
+    ]
+  },
+  {
+    "kanji": "出",
+    "questions": [
+      { "reading": "で", "type": "kun", "sentence": "外に（　）る", "answer": "で" },
+      { "reading": "だ", "type": "kun", "sentence": "（　）す", "answer": "だ" },
+      { "reading": "しゅつ", "type": "on", "sentence": "（　）発", "answer": "しゅつ" }
+    ]
+  },
+  {
+    "kanji": "立",
+    "questions": [
+      { "reading": "た", "type": "kun", "sentence": "（　）つ", "answer": "た" },
+      { "reading": "りつ", "type": "on", "sentence": "こく（　）", "answer": "りつ" }
+    ]
+  },
+  {
+    "kanji": "休",
+    "questions": [
+      { "reading": "やす", "type": "kun", "sentence": "（　）む", "answer": "やす" },
+      { "reading": "きゅう", "type": "on", "sentence": "（　）日", "answer": "きゅう" }
+    ]
+  },
+  {
+    "kanji": "先",
+    "questions": [
+      { "reading": "さき", "type": "kun", "sentence": "（　）に行く", "answer": "さき" },
+      { "reading": "せん", "type": "on", "sentence": "（　）生", "answer": "せん" }
+    ]
+  },
+  {
+    "kanji": "夕",
+    "questions": [
+      { "reading": "ゆう", "type": "kun", "sentence": "（　）がた", "answer": "ゆう" },
+      { "reading": "せき", "type": "on", "sentence": "一朝一（　）", "answer": "せき" }
+    ]
+  },
+  {
+    "kanji": "本",
+    "questions": [
+      { "reading": "ほん", "type": "on", "sentence": "（　）をよむ", "answer": "ほん" },
+      { "reading": "もと", "type": "kun", "sentence": "木の（　）", "answer": "もと" }
+    ]
+  },
+  {
+    "kanji": "文",
+    "questions": [
+      { "reading": "ぶん", "type": "on", "sentence": "作（　）", "answer": "ぶん" },
+      { "reading": "もん", "type": "on", "sentence": "（　）字", "answer": "もん" }
+    ]
+  },
+  {
+    "kanji": "字",
+    "questions": [
+      { "reading": "じ", "type": "on", "sentence": "（　）をかく", "answer": "じ" },
+      { "reading": "あざ", "type": "kun", "sentence": "大（　）", "answer": "あざ" }
+    ]
+  },
+  {
+    "kanji": "学",
+    "questions": [
+      { "reading": "がく", "type": "on", "sentence": "（　）校", "answer": "がく" },
+      { "reading": "まな", "type": "kun", "sentence": "（　）ぶ", "answer": "まな" }
+    ]
+  },
+  {
+    "kanji": "校",
+    "questions": [
+      { "reading": "こう", "type": "on", "sentence": "学（　）", "answer": "こう" }
+    ]
+  },
+  {
+    "kanji": "村",
+    "questions": [
+      { "reading": "むら", "type": "kun", "sentence": "小さな（　）", "answer": "むら" },
+      { "reading": "そん", "type": "on", "sentence": "農（　）", "answer": "そん" }
+    ]
+  },
+  {
+    "kanji": "町",
+    "questions": [
+      { "reading": "まち", "type": "kun", "sentence": "（　）を歩く", "answer": "まち" },
+      { "reading": "ちょう", "type": "on", "sentence": "（　）長", "answer": "ちょう" }
+    ]
+  },
+  {
+    "kanji": "森",
+    "questions": [
+      { "reading": "もり", "type": "kun", "sentence": "（　）の中", "answer": "もり" },
+      { "reading": "しん", "type": "on", "sentence": "（　）林", "answer": "しん" }
+    ]
+  },
+  {
+    "kanji": "正",
+    "questions": [
+      { "reading": "ただ", "type": "kun", "sentence": "（　）しい", "answer": "ただ" },
+      { "reading": "せい", "type": "on", "sentence": "（　）かい", "answer": "せい" },
+      { "reading": "しょう", "type": "on", "sentence": "お（　）月", "answer": "しょう" }
+    ]
+  },
+  {
+    "kanji": "水",
+    "questions": [
+      { "reading": "みず", "type": "kun", "sentence": "（　）をのむ", "answer": "みず" },
+      { "reading": "すい", "type": "on", "sentence": "（　）ようび", "answer": "すい" }
+    ]
+  },
+  {
+    "kanji": "火",
+    "questions": [
+      { "reading": "ひ", "type": "kun", "sentence": "（　）をつける", "answer": "ひ" },
+      { "reading": "か", "type": "on", "sentence": "（　）ようび", "answer": "か" }
+    ]
+  },
+  {
+    "kanji": "玉",
+    "questions": [
+      { "reading": "たま", "type": "kun", "sentence": "（　）ねぎ", "answer": "たま" },
+      { "reading": "ぎょく", "type": "on", "sentence": "宝（　）", "answer": "ぎょく" }
+    ]
+  },
+  {
+    "kanji": "王",
+    "questions": [
+      { "reading": "おう", "type": "on", "sentence": "（　）さま", "answer": "おう" }
+    ]
+  },
+  {
+    "kanji": "石",
+    "questions": [
+      { "reading": "いし", "type": "kun", "sentence": "（　）をなげる", "answer": "いし" },
+      { "reading": "せき", "type": "on", "sentence": "岩（　）", "answer": "せき" }
+    ]
+  },
+  {
+    "kanji": "竹",
+    "questions": [
+      { "reading": "たけ", "type": "kun", "sentence": "（　）やぶ", "answer": "たけ" },
+      { "reading": "ちく", "type": "on", "sentence": "（　）林", "answer": "ちく" }
+    ]
+  },
+  {
+    "kanji": "糸",
+    "questions": [
+      { "reading": "いと", "type": "kun", "sentence": "赤い（　）", "answer": "いと" },
+      { "reading": "し", "type": "on", "sentence": "毛（　）", "answer": "し" }
+    ]
+  },
+  {
+    "kanji": "貝",
+    "questions": [
+      { "reading": "かい", "type": "kun", "sentence": "（　）がら", "answer": "かい" }
+    ]
+  },
+  {
+    "kanji": "車",
+    "questions": [
+      { "reading": "くるま", "type": "kun", "sentence": "（　）にのる", "answer": "くるま" },
+      { "reading": "しゃ", "type": "on", "sentence": "電（　）", "answer": "しゃ" }
+    ]
+  },
+  {
+    "kanji": "金",
+    "questions": [
+      { "reading": "かね", "type": "kun", "sentence": "お（　）", "answer": "かね" },
+      { "reading": "きん", "type": "on", "sentence": "（　）ようび", "answer": "きん" }
+    ]
+  },
+  {
+    "kanji": "雨",
+    "questions": [
+      { "reading": "あめ", "type": "kun", "sentence": "（　）がふる", "answer": "あめ" },
+      { "reading": "う", "type": "on", "sentence": "（　）天", "answer": "う" }
+    ]
+  },
+  {
+    "kanji": "赤",
+    "questions": [
+      { "reading": "あか", "type": "kun", "sentence": "（　）い", "answer": "あか" },
+      { "reading": "せき", "type": "on", "sentence": "（　）飯", "answer": "せき" }
+    ]
+  },
+  {
+    "kanji": "青",
+    "questions": [
+      { "reading": "あお", "type": "kun", "sentence": "（　）い空", "answer": "あお" },
+      { "reading": "せい", "type": "on", "sentence": "（　）年", "answer": "せい" }
+    ]
+  },
+  {
+    "kanji": "白",
+    "questions": [
+      { "reading": "しろ", "type": "kun", "sentence": "（　）い", "answer": "しろ" },
+      { "reading": "はく", "type": "on", "sentence": "（　）紙", "answer": "はく" }
+    ]
+  }
+]
